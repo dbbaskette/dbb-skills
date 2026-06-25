@@ -1,0 +1,15 @@
+{
+  "name": "dbb-skills",
+  "owner": {
+    "name": "dbbaskette",
+    "email": "dbbaskette@gmail.com"
+  },
+  "description": "dbbaskette's personal Claude Code skills marketplace.",
+  "plugins": [
+    {
+      "name": "spring-ai-agentic-patterns",
+      "source": "./plugins/spring-ai-agentic-patterns",
+      "description": "Reference for Spring AI's five agentic workflow patterns — chain, parallelization, routing, orchestrator-workers, evaluator-optimizer — grounded in the canonical spring-ai-examples code, with a 'which pattern when' decision guide plus structured-output and model-portability notes."
+    }
+  ]
+}

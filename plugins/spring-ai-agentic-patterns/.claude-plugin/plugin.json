@@ -1,0 +1,12 @@
+{
+  "name": "spring-ai-agentic-patterns",
+  "displayName": "Spring AI Agentic Patterns",
+  "version": "0.1.0",
+  "description": "Reference for Spring AI's five agentic workflow patterns (chain, parallelization, routing, orchestrator-workers, evaluator-optimizer), grounded in the canonical spring-ai-examples modules. Includes a 'which pattern when' decision guide and structured-output / model-portability notes.",
+  "author": {
+    "name": "dbbaskette",
+    "email": "dbbaskette@gmail.com"
+  },
+  "keywords": ["spring-ai", "java", "agents", "workflows", "llm", "chatclient"],
+  "license": "MIT"
+}
