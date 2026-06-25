@@ -1,0 +1,12 @@
+{
+  "name": "tdd-bugfix",
+  "displayName": "TDD Bug Fix",
+  "version": "0.1.0",
+  "description": "Fix bugs test-first: reproduce the defect with a failing test, fix the root cause, then re-run to verify — with required red, green, and regression gates. Language-agnostic orchestrator over systematic-debugging and test-driven-development.",
+  "author": {
+    "name": "dbbaskette",
+    "email": "dbbaskette@gmail.com"
+  },
+  "keywords": ["bug", "bugfix", "debugging", "tdd", "regression-test", "testing", "fix"],
+  "license": "MIT"
+}

@@ -39,6 +39,7 @@ Skills auto-activate when their `description` matches what you're doing — no m
 | Plugin | What it covers |
 |---|---|
 | [`spring-ai-agentic-patterns`](plugins/spring-ai-agentic-patterns/skills/spring-ai-agentic-patterns/SKILL.md) | Choosing among Spring AI's five agentic workflow patterns (chain, parallelization, routing, orchestrator-workers, evaluator-optimizer) and matching the canonical `spring-ai-examples` class/method/record names. |
+| [`tdd-bugfix`](plugins/tdd-bugfix/skills/tdd-bugfix/SKILL.md) | Test-first bug fixing: reproduce the defect with a failing test, fix the root cause, then re-run to verify — with required red/green/regression gates. |
 
 ## Repository layout
 
